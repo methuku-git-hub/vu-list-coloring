@@ -1,6 +1,9 @@
 # A proof of Vu’s conjecture
 
-This repository contains a Lean 4 and Mathlib formalization of Theorem 1.1 of *A proof of Vu’s conjecture*, by Abhishek Methuku. The main declaration is `Vu.main_result_real`. The development also proves `Vu.main_result` for integer degree bounds.
+**Paper authors:** Peter Bradshaw and Abhishek Methuku.  
+**Lean formalization:** Abhishek Methuku.
+
+This repository formalizes Theorem 1.1 of *A proof of Vu’s conjecture* in Lean 4 and Mathlib. The main declaration is `Vu.main_result_real`. The development also proves `Vu.main_result` for integer degree bounds.
 
 ## Abstract
 
@@ -60,7 +63,7 @@ The two proofs depend only on `propext`, `Classical.choice`, and `Quot.sound`. T
 
 ## Sources and attribution
 
-The mathematical source is Theorem 1.1 of *A proof of Vu’s conjecture* by Abhishek Methuku. Sections 3–7 of the revised manuscript supply the proof. Its SHA-256 digest is `da3e9ecaa6fea8f9d7ba3cd64dd68cfc49e72e39ccc6b1f9eed7373a9633d968`. Abhishek Methuku supplied the mathematical proof and directed the formalization. OpenAI Codex wrote and checked the Lean development. [Project metadata](formalization.yaml) gives the scope and provenance.
+The mathematical source is Theorem 1.1 of *A proof of Vu’s conjecture* by Peter Bradshaw and Abhishek Methuku. Sections 3–7 of the manuscript revision used for registration supply the proof. The SHA-256 digest of that revision is `da3e9ecaa6fea8f9d7ba3cd64dd68cfc49e72e39ccc6b1f9eed7373a9633d968`. Abhishek Methuku supplied that revision and directed the formalization. OpenAI Codex wrote and checked the Lean development. [Project metadata](formalization.yaml) gives the scope and provenance.
 
 ## License and further reading
 

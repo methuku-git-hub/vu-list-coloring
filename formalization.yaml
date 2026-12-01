@@ -10,13 +10,13 @@ classification:
   msc2020: [05C15]
 sources:
   - title: A proof of Vu's conjecture
-    authors: [Abhishek Methuku]
+    authors: [Peter Bradshaw, Abhishek Methuku]
     type: paper
     location: Theorem 1.1, with the proof in Sections 3 through 7
     id: "urn:sha256:da3e9ecaa6fea8f9d7ba3cd64dd68cfc49e72e39ccc6b1f9eed7373a9633d968"
     relationship: formalizes
     author_endorsement: participated
-    note: The author supplied this unpublished revision and directed the formalization. The paper is identified by its file digest. The code license applies to the repository.
+    note: Abhishek Methuku supplied the manuscript revision used for registration and directed the formalization. The digest identifies that revision. The code license applies to the repository.
   - title: A General Upper Bound on the List Chromatic Number of Locally Sparse Graphs
     authors: [Van H. Vu]
     type: paper
@@ -53,7 +53,7 @@ automation:
       models: [Codex]
       framework: ChatGPT Work Mode
       tool_setup: Codex implemented and tested Lean proofs using the pinned Lean and Mathlib versions. Comparator checked both declarations against the independent Challenge.
-  notes: Abhishek Methuku provided the mathematical proof and directed the formalization. Codex wrote and checked the Lean development.
+  notes: Abhishek Methuku supplied the source manuscript and directed the formalization. Codex wrote and checked the Lean development.
 fidelity:
   divergences: The conclusion is expressed as proper colorability from arbitrary finite vertex lists of size at least the floor of the bound. The palette type is arbitrary. The regular refinement follows the energy increment proof, including diagonal pairs. The groups of neighbors are packed in a fixed order. Rooted components are counted as subsets of the neighborhood of radius r−1.
 review:
